@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PizzaShop</title>
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body class="bg-dark-bg" style="background-color: #210a01">
+    <header
+      class="sticky top-0 z-50 "
+      style="background-color: #210a01; border-color: #ff6432"
+    >
+      <div
+        class="container mx-auto px-4 py-4 flex items-center justify-between"
+      >
+        <div
+          class="text-2xl font-bold"
+          style="
+            background: linear-gradient(
+              261.69deg,
+              #ff6432 12.12%,
+              #ffa228 86.72%
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+          "
+        >
+          pizzashop
+        </div>
+        <nav class="hidden md:flex gap-8">
+          <a
+            href="#"
+            class="text-gray-300 hover:text-gradient-end transition"
+            style="color: #ffa228"
+            >Home</a
+          >
+          <a
+            href="#menu"
+            class="text-gray-300 hover:text-gradient-end transition"
+            style="color: #ffa228"
+            >Menu</a
+          >
+          <a
+            href="#events"
+            class="text-gray-300 hover:text-gradient-end transition"
+            style="color: #ffa228"
+            >Events</a
+          >
+          <a
+            href="#about"
+            class="text-gray-300 hover:text-gradient-end transition"
+            style="color: #ffa228"
+            >About us</a
+          >
+        </nav>
+        <div class="flex items-center gap-4">
+          <button
+            class="text-white px-13 py-2 rounded-full font-semibold transition hover:opacity-90"
+            style="
+              background: linear-gradient(
+                261.69deg,
+                #ff6432 12.12%,
+                #ffa228 86.72%
+              );
+            "
+          >
+            Log in
+          </button>
+          <button
+            class="w-10 h-10 rounded-full flex items-center justify-center transition hover:opacity-90"
+          >
+            <img src="/public/cart.svg" alt="cart" />
+
+          </button>
+
+        </div>
+      </div>
+    </header>
+
+
+    <section class="py-16 md:py-24" style="background-color: #210a01">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+          <div>
+            <h1 class="text-5xl md:text-6xl font-bold text-white mb-6">
+              The Fastest<br />
+              <span class="flex items-center gap-3">
+                Pizza
+<img src="/public/hero-text-svg.svg" alt="">
+                Delivery
+              </span>
+            </h1>
+            <p class="text-gray-300 mb-8 text-lg">
+              We will deliver juicy pizza for your family in 30 minutes, if the
+              courier is late - pizza is free!
+            </p>
+
+            <div class="mb-12">
+              <p class="text-gray-400 mb-4">Cooking process:</p>
+
+              <div
+                class="w-48 h-40  rounded-3xl flex items-center justify-center mb-8 overflow-hidden"
+              >
+                <img
+                  src="/public/hero-image1.png"
+                  alt="cooking-process"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <button
+                class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-semibold"
+              >
+                To order
+              </button>
+              <button
+                class="border-2 border-orange-500 text-orange-500 hover:bg-orange-500 hover:text-white px-8 py-3 rounded-full font-semibold transition"
+              >
+                Pizza-Menu
+              </button>
+            </div>
+          </div>
+
+
+          <div class="flex justify-center">
+
+            <div
+              class="w-full   rounded-3xl flex items-center justify-center overflow-hidden"
+            >
+              <img src="/public/hero-image2.png" alt="hero-pizza" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 md:py-24" style="background-color: #210a01">
+      <div class="container mx-auto px-4">
+
+        <div class="mb-16 relative">
+
+          <div
+            class="w-full h-40 md:h-56 bg-gray-700 rounded-3xl flex items-center justify-center overflow-hidden"
+          >
+            <img
+              src="/public/popular-image.png"
+              alt="most-popular-banner"
+              class="w-full h-full object-cover"
+            />
+            <h2 class="absolute text-4xl md:text-5xl font-bold text-white">
+              MOST POPULAR PIZZA
+            </h2>
+          </div>
+        </div>
+
+
+    <section
+      id="events"
+      class="py-16 md:py-24"
+      style="background-color: #210a01"
+    >
+      <div class="container mx-auto px-4">
+        <h2 class="text-5xl font-bold text-white text-center mb-16">Events</h2>
+        <p class="text-center text-gray-300 mb-12 max-w-2xl mx-auto">
+          There are regular events in our pizzeria that will allow you to eat
+          delicious food for a lower price!
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+          <div
+            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+          >
+
+            <img
+              src="/public/events1.png"
+              alt="event"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+            >
+              <h3 class="text-2xl font-bold text-white mb-4">HOW WE COOKING</h3>
+              <button
+                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                style="
+                  background: linear-gradient(
+                    261.69deg,
+                    #ff6432 12.12%,
+                    #ffa228 86.72%
+                  );
+                "
+              >
+                More
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+          >
+            <img
+              src="/public/events2.png"
+              alt="event"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+            >
+              <h3 class="text-2xl font-bold text-white mb-4">OUR BLOG</h3>
+              <button
+                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                style="
+                  background: linear-gradient(
+                    261.69deg,
+                    #ff6432 12.12%,
+                    #ffa228 86.72%
+                  );
+                "
+              >
+                More
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="md:row-span-2 group relative h-full min-h-96 rounded-3xl overflow-hidden cursor-pointer md:col-start-3"
+          >
+            <img
+              src="/public/events3.png"
+              alt="events-side"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+
+          </div>
+
+          <div
+            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+          >
+
+            <img
+              src="/public/events4.png"
+              alt="event"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+            >
+              <h3 class="text-2xl font-bold text-white mb-4">
+                TWO PIZZA FOR 1 PRICE
+              </h3>
+              <button
+                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                style="
+                  background: linear-gradient(
+                    261.69deg,
+                    #ff6432 12.12%,
+                    #ffa228 86.72%
+                  );
+                "
+              >
+                More
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+          >
+            <img
+              src="/public/events5.png"
+              alt="event"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+            >
+              <h3 class="text-2xl font-bold text-white mb-4">KITCHEN TOUR</h3>
+              <button
+                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                style="
+                  background: linear-gradient(
+                    261.69deg,
+                    #ff6432 12.12%,
+                    #ffa228 86.72%
+                  );
+                "
+              >
+                More
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer md:col-start-1"
+          >
+            <img
+              src="/public/events6.png"
+              alt="event"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+            >
+              <h3 class="text-2xl font-bold text-white mb-4">
+                FREE COFFEE FOR 3 PIZZA
+              </h3>
+              <button
+                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                style="
+                  background: linear-gradient(
+                    261.69deg,
+                    #ff6432 12.12%,
+                    #ffa228 86.72%
+                  );
+                "
+              >
+                More
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+          >
+
+            <img
+              src="/public/events1.png"
+              alt="event"
+              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+            >
+              <h3 class="text-2xl font-bold text-white mb-4">OUR INSTAGRAM</h3>
+              <button
+                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                style="
+                  background: linear-gradient(
+                    261.69deg,
+                    #ff6432 12.12%,
+                    #ffa228 86.72%
+                  );
+                "
+              >
+                More
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="about"
+      class="py-16 md:py-24"
+      style="background-color: #210a01"
+    >
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+          <div>
+            <h2 class="text-5xl font-bold text-white mb-8">About us</h2>
+            <p class="text-gray-300 mb-6 leading-relaxed">
+              In just a couple of years, we have opened 6 outlets in different
+              cities: Kazan, Chelyabinsk, Ufa, Samara, Izhevsk, and in the
+              future we plan to develop the network in other major cities of
+              Russia.
+            </p>
+            <div class="flex gap-4">
+              <div class=" rounded-2xl overflow-hidden">
+                <img src="/public/about1.png" alt="pizza-1" class="w-full h-full object-cover" />
+              </div>
+            </div>
+            <p class="text-gray-300 mb-8 leading-relaxed">
+              The kitchen of each point is at least: 400-500 sq. m. meters,
+              hundreds of employees, smoothly performing work in order to
+              receive / prepare / form / deliver customer orders on time.
+            </p>
+
+          </div>
+
+          <div class="flex justify-center">
+            <div
+              class="w-full  rounded-3xl overflow-hidden flex items-center justify-center"
+            >
+              <img
+                src="/public/about2.png"
+                alt="about-pizza"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="border-t py-12 md:py-16"
+      style="background-color: #1a0802; "
+    >
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
+
+          <div>
+            <h3
+              class="text-2xl font-bold mb-4"
+              style="
+                background: linear-gradient(
+                  261.69deg,
+                  #ff6432 12.12%,
+                  #ffa228 86.72%
+                );
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+              "
+            >
+              pizzashop
+            </h3>
+          </div>
+
+
+          <div>
+            <h4 class="text-white font-bold mb-4">Home</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="#" class="text-gray-400 transition" style="color: #ccc"
+                  >To Order</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 transition" style="color: #ccc"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 transition" style="color: #ccc"
+                  >Events</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-gray-400 transition" style="color: #ccc"
+                  >Menu</a
+                >
+              </li>
+            </ul>
+          </div>
+
+
+          <div>
+            <h4 class="text-white font-bold mb-4">Events</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >3 Pizza 1 Free Coffee</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >2 Pizza for 1 Price</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Kitchen Tour</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-4">Menu</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Show All</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Seaproducts</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Vegan</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Meat</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-4">About Us</h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Our History</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-orange-500 transition"
+                  >Why We?</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between"
+        >
+          <p class="text-orange-500 font-semibold text-lg">
+            +7 (937) 333-55-33
+          </p>
+
+          <div class="flex gap-6 mt-6 md:mt-0">
+
+            <img src="/public/socials.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/index.js"></script>
+  </body>
+</html>
