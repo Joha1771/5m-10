@@ -7,157 +7,79 @@
     <title>PizzaShop</title>
     <link href="/src/style.css" rel="stylesheet" />
   </head>
-  <body class="bg-dark-bg" style="background-color: #210a01">
-    <header
-      class="sticky top-0 z-50 "
-      style="background-color: #210a01; border-color: #ff6432"
-    >
-      <div
-        class="container mx-auto px-4 py-4 flex items-center justify-between"
-      >
-        <div
-          class="text-2xl font-bold"
-          style="
-            background: linear-gradient(
-              261.69deg,
-              #ff6432 12.12%,
-              #ffa228 86.72%
-            );
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-          "
-        >
-          pizzashop
-        </div>
-        <nav class="hidden md:flex gap-8">
-          <a
-            href="#"
-            class="text-gray-300 hover:text-gradient-end transition"
-            style="color: #ffa228"
-            >Home</a
-          >
-          <a
-            href="#menu"
-            class="text-gray-300 hover:text-gradient-end transition"
-            style="color: #ffa228"
-            >Menu</a
-          >
-          <a
-            href="#events"
-            class="text-gray-300 hover:text-gradient-end transition"
-            style="color: #ffa228"
-            >Events</a
-          >
-          <a
-            href="#about"
-            class="text-gray-300 hover:text-gradient-end transition"
-            style="color: #ffa228"
-            >About us</a
-          >
+  <body class="bg-[#210a01]">
+    <header class="sticky top-0 z-50 bg-[#210a01] border-b border-[#ff6432]/20">
+      <div class="container flex items-center justify-between px-4 py-4 mx-auto">
+        <div class="text-2xl font-bold text-gradient">pizzashop</div>
+        <nav class="hidden gap-8 md:flex">
+          <a href="#" class="text-[#ffa228] transition hover:opacity-80">Home</a>
+          <a href="#menu" class="text-[#ffa228] transition hover:opacity-80">Menu</a>
+          <a href="#events" class="text-[#ffa228] transition hover:opacity-80">Events</a>
+          <a href="#about" class="text-[#ffa228] transition hover:opacity-80">About us</a>
         </nav>
         <div class="flex items-center gap-4">
-          <button
-            class="text-white px-13 py-2 rounded-full font-semibold transition hover:opacity-90"
-            style="
-              background: linear-gradient(
-                261.69deg,
-                #ff6432 12.12%,
-                #ffa228 86.72%
-              );
-            "
-          >
+          <button class="px-10 py-2 font-semibold text-white transition rounded-full hover:opacity-90 btn-gradient">
             Log in
           </button>
-          <button
-            class="w-10 h-10 rounded-full flex items-center justify-center transition hover:opacity-90"
-          >
-            <img src="/public/cart.svg" alt="cart" />
-
+          <button class="flex items-center justify-center w-10 h-10 transition rounded-full hover:opacity-90">
+            <img src="/cart.svg" alt="cart" />
           </button>
-
         </div>
       </div>
     </header>
 
-
-    <section class="py-16 md:py-24" style="background-color: #210a01">
-      <div class="container mx-auto px-4">
-        <div class="grid md:grid-cols-2 gap-12 items-center">
-
-          <div>
-            <h1 class="text-5xl md:text-6xl font-bold text-white mb-6">
-              The Fastest<br />
-              <span class="flex items-center gap-3">
-                Pizza
-<img src="/public/hero-text-svg.svg" alt="">
-                Delivery
-              </span>
-            </h1>
-            <p class="text-gray-300 mb-8 text-lg">
-              We will deliver juicy pizza for your family in 30 minutes, if the
-              courier is late - pizza is free!
-            </p>
-
-            <div class="mb-12">
-              <p class="text-gray-400 mb-4">Cooking process:</p>
-
-              <div
-                class="w-48 h-40  rounded-3xl flex items-center justify-center mb-8 overflow-hidden"
-              >
-                <img
-                  src="/public/hero-image1.png"
-                  alt="cooking-process"
-                  class="w-full h-full object-cover"
-                />
+    <main>
+      <section class="py-16 md:py-24">
+        <div class="container px-4 mx-auto">
+          <div class="grid items-center gap-12 md:grid-cols-2">
+            <div>
+              <h1 class="mb-6 text-5xl font-bold text-white md:text-6xl">
+                The Fastest<br />
+                <span class="flex items-center gap-3">
+                  Pizza <img src="/hero-text-svg.svg" alt="" /> Delivery
+                </span>
+              </h1>
+              <p class="mb-8 text-lg text-gray-300">
+                We will deliver juicy pizza for your family in 30 minutes, if the courier is late - pizza is free!
+              </p>
+              <div class="mb-12">
+                <p class="mb-4 text-gray-400">Cooking process:</p>
+                <div class="w-48 h-40 overflow-hidden rounded-3xl">
+                  <img src="/hero-image1.png" alt="cooking" class="object-cover w-full h-full" />
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <button class="px-8 py-3 font-semibold text-white bg-orange-500 rounded-full hover:bg-orange-600">To order</button>
+                <button class="px-8 py-3 font-semibold text-orange-500 transition border-2 border-orange-500 rounded-full hover:bg-orange-500 hover:text-white">Pizza-Menu</button>
               </div>
             </div>
-
-            <div class="flex gap-4">
-              <button
-                class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-3 rounded-full font-semibold"
-              >
-                To order
-              </button>
-              <button
-                class="border-2 border-orange-500 text-orange-500 hover:bg-orange-500 hover:text-white px-8 py-3 rounded-full font-semibold transition"
-              >
-                Pizza-Menu
-              </button>
-            </div>
-          </div>
-
-
-          <div class="flex justify-center">
-
-            <div
-              class="w-full   rounded-3xl flex items-center justify-center overflow-hidden"
-            >
-              <img src="/public/hero-image2.png" alt="hero-pizza" class="w-full h-full object-cover" />
+            <div class="flex justify-center">
+              <div class="w-full overflow-hidden rounded-3xl">
+                <img src="/hero-image2.png" alt="hero-pizza" class="object-cover w-full h-full" />
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="py-16 md:py-24" style="background-color: #210a01">
-      <div class="container mx-auto px-4">
-
-        <div class="mb-16 relative">
-
-          <div
-            class="w-full h-40 md:h-56 bg-gray-700 rounded-3xl flex items-center justify-center overflow-hidden"
-          >
-            <img
-              src="/public/popular-image.png"
-              alt="most-popular-banner"
-              class="w-full h-full object-cover"
-            />
-            <h2 class="absolute text-4xl md:text-5xl font-bold text-white">
-              MOST POPULAR PIZZA
-            </h2>
-          </div>
+      <section id="menu" class="py-16 md:py-24">
+        <div class="container px-4 mx-auto max-w-7xl">
+          <h2 class="mb-16 text-5xl italic font-bold text-center text-white">Menu</h2>
+          <div id="menu-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
         </div>
+      </section>
+
+      <section class="py-16">
+        <div class="container px-4 mx-auto max-w-7xl">
+          <div class="relative mb-16">
+            <div class="flex items-center justify-center w-full h-40 overflow-hidden bg-gray-700 md:h-56 rounded-3xl">
+              <img src="/popular-image.png" alt="most-popular-banner" class="object-cover w-full h-full brightness-50" />
+              <h2 class="absolute text-4xl font-bold text-white uppercase md:text-5xl">Most Popular Pizza</h2>
+            </div>
+          </div>
+          <div id="popular-grid" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
 
 
     <section
@@ -165,31 +87,31 @@
       class="py-16 md:py-24"
       style="background-color: #210a01"
     >
-      <div class="container mx-auto px-4">
-        <h2 class="text-5xl font-bold text-white text-center mb-16">Events</h2>
-        <p class="text-center text-gray-300 mb-12 max-w-2xl mx-auto">
+      <div class="container px-4 mx-auto">
+        <h2 class="mb-16 text-5xl font-bold text-center text-white">Events</h2>
+        <p class="max-w-2xl mx-auto mb-12 text-center text-gray-300">
           There are regular events in our pizzeria that will allow you to eat
           delicious food for a lower price!
         </p>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
 
 
           <div
-            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+            class="relative h-56 overflow-hidden cursor-pointer group rounded-3xl"
           >
 
             <img
               src="/public/events1.png"
               alt="event"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+              class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/70 to-transparent"
             >
-              <h3 class="text-2xl font-bold text-white mb-4">HOW WE COOKING</h3>
+              <h3 class="mb-4 text-2xl font-bold text-white">HOW WE COOKING</h3>
               <button
-                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                class="self-start px-16 py-2 font-semibold text-white transition rounded-full hover:opacity-90"
                 style="
                   background: linear-gradient(
                     261.69deg,
@@ -204,19 +126,19 @@
           </div>
 
           <div
-            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+            class="relative h-56 overflow-hidden cursor-pointer group rounded-3xl"
           >
             <img
               src="/public/events2.png"
               alt="event"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+              class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/70 to-transparent"
             >
-              <h3 class="text-2xl font-bold text-white mb-4">OUR BLOG</h3>
+              <h3 class="mb-4 text-2xl font-bold text-white">OUR BLOG</h3>
               <button
-                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                class="self-start px-16 py-2 font-semibold text-white transition rounded-full hover:opacity-90"
                 style="
                   background: linear-gradient(
                     261.69deg,
@@ -231,33 +153,33 @@
           </div>
 
           <div
-            class="md:row-span-2 group relative h-full min-h-96 rounded-3xl overflow-hidden cursor-pointer md:col-start-3"
+            class="relative h-full overflow-hidden cursor-pointer md:row-span-2 group min-h-96 rounded-3xl md:col-start-3"
           >
             <img
               src="/public/events3.png"
               alt="events-side"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
 
           </div>
 
           <div
-            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+            class="relative h-56 overflow-hidden cursor-pointer group rounded-3xl"
           >
 
             <img
               src="/public/events4.png"
               alt="event"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+              class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/70 to-transparent"
             >
-              <h3 class="text-2xl font-bold text-white mb-4">
+              <h3 class="mb-4 text-2xl font-bold text-white">
                 TWO PIZZA FOR 1 PRICE
               </h3>
               <button
-                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                class="self-start px-16 py-2 font-semibold text-white transition rounded-full hover:opacity-90"
                 style="
                   background: linear-gradient(
                     261.69deg,
@@ -272,19 +194,19 @@
           </div>
 
           <div
-            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+            class="relative h-56 overflow-hidden cursor-pointer group rounded-3xl"
           >
             <img
               src="/public/events5.png"
               alt="event"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+              class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/70 to-transparent"
             >
-              <h3 class="text-2xl font-bold text-white mb-4">KITCHEN TOUR</h3>
+              <h3 class="mb-4 text-2xl font-bold text-white">KITCHEN TOUR</h3>
               <button
-                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                class="self-start px-16 py-2 font-semibold text-white transition rounded-full hover:opacity-90"
                 style="
                   background: linear-gradient(
                     261.69deg,
@@ -299,21 +221,21 @@
           </div>
 
           <div
-            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer md:col-start-1"
+            class="relative h-56 overflow-hidden cursor-pointer group rounded-3xl md:col-start-1"
           >
             <img
               src="/public/events6.png"
               alt="event"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+              class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/70 to-transparent"
             >
-              <h3 class="text-2xl font-bold text-white mb-4">
+              <h3 class="mb-4 text-2xl font-bold text-white">
                 FREE COFFEE FOR 3 PIZZA
               </h3>
               <button
-                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                class="self-start px-16 py-2 font-semibold text-white transition rounded-full hover:opacity-90"
                 style="
                   background: linear-gradient(
                     261.69deg,
@@ -328,20 +250,20 @@
           </div>
 
           <div
-            class="group relative h-56 rounded-3xl overflow-hidden cursor-pointer"
+            class="relative h-56 overflow-hidden cursor-pointer group rounded-3xl"
           >
 
             <img
               src="/public/events1.png"
               alt="event"
-              class="w-full h-full object-cover group-hover:scale-110 transition duration-300"
+              class="object-cover w-full h-full transition duration-300 group-hover:scale-110"
             />
             <div
-              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6"
+              class="absolute inset-0 flex flex-col justify-end p-6 bg-gradient-to-t from-black/70 to-transparent"
             >
-              <h3 class="text-2xl font-bold text-white mb-4">OUR INSTAGRAM</h3>
+              <h3 class="mb-4 text-2xl font-bold text-white">OUR INSTAGRAM</h3>
               <button
-                class="text-white px-16 py-2 rounded-full font-semibold self-start transition hover:opacity-90"
+                class="self-start px-16 py-2 font-semibold text-white transition rounded-full hover:opacity-90"
                 style="
                   background: linear-gradient(
                     261.69deg,
@@ -363,23 +285,23 @@
       class="py-16 md:py-24"
       style="background-color: #210a01"
     >
-      <div class="container mx-auto px-4">
-        <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div class="container px-4 mx-auto">
+        <div class="grid items-center gap-12 md:grid-cols-2">
 
           <div>
-            <h2 class="text-5xl font-bold text-white mb-8">About us</h2>
-            <p class="text-gray-300 mb-6 leading-relaxed">
+            <h2 class="mb-8 text-5xl font-bold text-white">About us</h2>
+            <p class="mb-6 leading-relaxed text-gray-300">
               In just a couple of years, we have opened 6 outlets in different
               cities: Kazan, Chelyabinsk, Ufa, Samara, Izhevsk, and in the
               future we plan to develop the network in other major cities of
               Russia.
             </p>
             <div class="flex gap-4">
-              <div class=" rounded-2xl overflow-hidden">
-                <img src="/public/about1.png" alt="pizza-1" class="w-full h-full object-cover" />
+              <div class="overflow-hidden rounded-2xl">
+                <img src="/public/about1.png" alt="pizza-1" class="object-cover w-full h-full" />
               </div>
             </div>
-            <p class="text-gray-300 mb-8 leading-relaxed">
+            <p class="mb-8 leading-relaxed text-gray-300">
               The kitchen of each point is at least: 400-500 sq. m. meters,
               hundreds of employees, smoothly performing work in order to
               receive / prepare / form / deliver customer orders on time.
@@ -389,12 +311,12 @@
 
           <div class="flex justify-center">
             <div
-              class="w-full  rounded-3xl overflow-hidden flex items-center justify-center"
+              class="flex items-center justify-center w-full overflow-hidden rounded-3xl"
             >
               <img
                 src="/public/about2.png"
                 alt="about-pizza"
-                class="w-full h-full object-cover"
+                class="object-cover w-full h-full"
               />
             </div>
           </div>
@@ -403,15 +325,15 @@
     </section>
 
     <footer
-      class="border-t py-12 md:py-16"
+      class="py-12 border-t md:py-16"
       style="background-color: #1a0802; "
     >
-      <div class="container mx-auto px-4">
-        <div class="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
+      <div class="container px-4 mx-auto">
+        <div class="grid grid-cols-1 gap-8 mb-12 md:grid-cols-5">
 
           <div>
             <h3
-              class="text-2xl font-bold mb-4"
+              class="mb-4 text-2xl font-bold"
               style="
                 background: linear-gradient(
                   261.69deg,
@@ -429,7 +351,7 @@
 
 
           <div>
-            <h4 class="text-white font-bold mb-4">Home</h4>
+            <h4 class="mb-4 font-bold text-white">Home</h4>
             <ul class="space-y-2">
               <li>
                 <a href="#" class="text-gray-400 transition" style="color: #ccc"
@@ -456,26 +378,26 @@
 
 
           <div>
-            <h4 class="text-white font-bold mb-4">Events</h4>
+            <h4 class="mb-4 font-bold text-white">Events</h4>
             <ul class="space-y-2">
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >3 Pizza 1 Free Coffee</a
                 >
               </li>
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >2 Pizza for 1 Price</a
                 >
               </li>
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Kitchen Tour</a
                 >
               </li>
@@ -483,33 +405,33 @@
           </div>
 
           <div>
-            <h4 class="text-white font-bold mb-4">Menu</h4>
+            <h4 class="mb-4 font-bold text-white">Menu</h4>
             <ul class="space-y-2">
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Show All</a
                 >
               </li>
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Seaproducts</a
                 >
               </li>
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Vegan</a
                 >
               </li>
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Meat</a
                 >
               </li>
@@ -517,19 +439,19 @@
           </div>
 
           <div>
-            <h4 class="text-white font-bold mb-4">About Us</h4>
+            <h4 class="mb-4 font-bold text-white">About Us</h4>
             <ul class="space-y-2">
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Our History</a
                 >
               </li>
               <li>
                 <a
                   href="#"
-                  class="text-gray-400 hover:text-orange-500 transition"
+                  class="text-gray-400 transition hover:text-orange-500"
                   >Why We?</a
                 >
               </li>
@@ -538,9 +460,9 @@
         </div>
 
         <div
-          class="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between"
+          class="flex flex-col items-center justify-between pt-8 border-t border-slate-800 md:flex-row"
         >
-          <p class="text-orange-500 font-semibold text-lg">
+          <p class="text-lg font-semibold text-orange-500">
             +7 (937) 333-55-33
           </p>
 
